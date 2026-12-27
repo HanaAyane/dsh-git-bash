@@ -1,0 +1,16 @@
+{
+  "name": "dsh-git-bash",
+  "version": "0.1.0",
+  "description": "Use Git for Windows Bash for shell-capable DSH Desktop agent presets.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": ["index.js", "presets.js", "cordis.patch.yml", "README.md"],
+  "scripts": { "test": "node --test" },
+  "engines": { "dsh": ">=0.4.0-rc.1 <0.5.0-0" },
+  "dsh": { "bundle": { "platforms": ["win32"], "patch": "./cordis.patch.yml" } }
+}

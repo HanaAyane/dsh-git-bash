@@ -1,0 +1,16 @@
+# Only the Windows desktop profile loads this bundle. Keep the host sandbox.
+- insert:
+    - id: git-bash
+      name: dsh-git-bash
+- id: pwsh-sandbox
+  name: '@deepseek-ai/dsh-pwsh-sandbox'
+  disabled: true
+- id: bash-sandbox
+  name: '@deepseek-ai/dsh-bash-sandbox'
+  disabled: false
+  inject: [gitBashReady]
+# Cordis starts sibling entries concurrently. Wait for the listener before
+# publishing the registry, including on a profile reload.
+- id: agent-preset-registry
+  name: '@deepseek-ai/dsh-agent-preset-registry'
+  inject: [gitBashReady]
