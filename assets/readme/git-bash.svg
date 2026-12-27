@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 164" width="540" height="164" role="img" aria-labelledby="title desc">
+  <title id="title">DSH · Git Bash</title>
+  <desc id="desc">A terminal showing Bash 5.2.37 on MINGW64 next to a pixel whale with a branching waterspout.</desc>
+  <rect x="1" y="1" width="538" height="162" rx="16" fill="#101d32" stroke="#345170" stroke-width="2"/>
+  <path d="M2 43h536" stroke="#345170"/>
+  <g font-family="Consolas, 'DejaVu Sans Mono', monospace">
+    <path d="m23 15 7 7-7 7m11 0h9" fill="none" stroke="#74e6ba" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="56" y="28" font-size="18" font-weight="bold" fill="#f2f7ff">DSH <tspan fill="#86a4c3">/</tspan> Git Bash</text>
+    <text x="516" y="28" text-anchor="end" font-size="16" fill="#90cfff">MINGW64</text>
+    <g font-size="22">
+      <text x="24" y="79" fill="#74e6ba">$ <tspan fill="#f2f7ff">echo </tspan><tspan fill="#ffb397">"$BASH_VERSION"</tspan></text>
+      <text x="24" y="109" fill="#f2f7ff">5.2.37(1)-release</text>
+      <text x="24" y="139" fill="#74e6ba">$</text>
+      <path fill="#74e6ba" d="M50 122h11v20H50z"/>
+    </g>
+  </g>
+  <g transform="translate(365 52) scale(4)" shape-rendering="crispEdges">
+    <!-- Branch and spray -->
+    <path fill="#ff936d" d="M11 9V3h1v2h3V4h1v2h-4v3zM10 1h3v3h-3zM14 2h3v3h-3zM7 4h2v2H7z"/>
+    <path fill="#74e6ba" d="M2 8h2v1H2zm1-1h1v3H3zm19-3h1v1h-1zm8 15h2v1h-2zm-4 3h1v1h-1z"/>
+    <!-- Whale, tail, belly, and fin -->
+    <path fill="#60b7ff" d="M3 13h2v-2h3V9h10v1h3v2h2v2h5v-2h-2v-2h-1V8h4v1h2v2h1V9h2V8h3v3h-1v2h-3v3h-2v2h-3v2h-4v2h-4v1H8v-1H5v-2H3z"/>
+    <path fill="#2b7ddb" d="M3 18h12v-1h6v-1h7v-2h3v2h-1v2h-2v2h-4v2h-4v1H8v-1H5v-2H3z"/>
+    <path fill="#c5e9ff" d="M3 18h8v1h10v1h-2v2H8v-1H5v-1H3z"/>
+    <path fill="#60b7ff" d="M14 17h4v2h2v2h-4v-1h-2z"/>
+    <path fill="#101d32" d="M7 14h2v2H7z"/>
+    <path fill="#f2f7ff" d="M7 14h1v1H7zm2-4h5v1H9zm-3 2h2v1H6z"/>
+    <path fill="#ff936d" d="M10 16h2v1h-2z"/>
+    <path fill="#60b7ff" d="M1 24h5v1H1zm8 1h11v1H9zm14-1h4v1h-4zm10-2h2v1h-2z"/>
+  </g>
+</svg>
